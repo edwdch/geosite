@@ -1,8 +1,8 @@
 # Geosite List
 
-Total: 1563 files
+Total: 1564 files
 
-## Category (122)
+## Category (123)
 
 | Name | Source |
 | --- | --- |
@@ -28,6 +28,7 @@ Total: 1563 files
 | category-blog-cn | [![GitHub](https://img.shields.io/badge/-source-gray?logo=github)](https://github.com/v2fly/domain-list-community/blob/master/data/category-blog-cn) |
 | category-bourse-ir | [![GitHub](https://img.shields.io/badge/-source-gray?logo=github)](https://github.com/v2fly/domain-list-community/blob/master/data/category-bourse-ir) |
 | category-browser-!cn | [![GitHub](https://img.shields.io/badge/-source-gray?logo=github)](https://github.com/v2fly/domain-list-community/blob/master/data/category-browser-!cn) |
+| category-captcha | [![GitHub](https://img.shields.io/badge/-source-gray?logo=github)](https://github.com/v2fly/domain-list-community/blob/master/data/category-captcha) |
 | category-cas | [![GitHub](https://img.shields.io/badge/-source-gray?logo=github)](https://github.com/v2fly/domain-list-community/blob/master/data/category-cas) |
 | category-cdn-!cn | [![GitHub](https://img.shields.io/badge/-source-gray?logo=github)](https://github.com/v2fly/domain-list-community/blob/master/data/category-cdn-!cn) |
 | category-cdn-cn | [![GitHub](https://img.shields.io/badge/-source-gray?logo=github)](https://github.com/v2fly/domain-list-community/blob/master/data/category-cdn-cn) |
